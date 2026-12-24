@@ -14,16 +14,14 @@ submenuParents.forEach(parentLi => {
 
     parentLink.addEventListener("click", function (e) {
     e.preventDefault();
-    //closeAllSubmenusExcept(parentLi);
-    closeAllSubmenus();
+    closeAllSubmenusExcept(parentLi);
     toggleSubmenu();
     });
 
     parentLink.addEventListener("keydown", function (e) {
     if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        //closeAllSubmenusExcept(parentLi);
-        closeAllSubmenus();
+        closeAllSubmenusExcept(parentLi);
         toggleSubmenu();
     }
     });

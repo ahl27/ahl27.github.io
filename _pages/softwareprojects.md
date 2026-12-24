@@ -7,16 +7,16 @@ author_profile: true
 
 ------
 
-This page details some of software-related side projects I've worked on for fun. A description of the research projects I do for my work can be found on the [Research page](https://www.ahl27.com/research/). **Note:** some of my most interesting work is on [my blog page](https://www.ahl27.com/blog)!
+This page details some of software-related side projects I've worked on for fun. A description of the research projects I do for my work can be found on the [Research page](/research/). **Note:** some of my most interesting work is on [my blog page](/blog/)!
 
 -----
 ## Programming Languages
 -----
 
 ### Froth
-![](../images/froth.png)
+![](/images/froth.png)
 
-`froth` is a Forth implementation that runs on top of R! You can download it from CRAN, and learn to use it by checking out [my tutorials](https://www.ahl27.com/tutorials).
+`froth` is a Forth implementation that runs on top of R! You can download it from CRAN, and learn to use it by checking out [my tutorials](/tutorials/).
 
 -----
 
@@ -29,7 +29,7 @@ I'm a big fan of esoteric languages, and one that really caught my eye was [Whit
 
 ### Web Server
 
-![](../images/EDF54D17-43E0-4847-BD59-0C86817DD8AB.jpeg)
+![](/images/EDF54D17-43E0-4847-BD59-0C86817DD8AB.jpeg){: loading="lazy"}
 
 I built a web server to centralize my files, gain some experience with LAMP stacks, and have a robust compute environment that I could access remotely from something like an iPad. My web server hosts NextCloud to store my files on, and runs RStudio Server edition on a virtual machine.
 
@@ -39,7 +39,7 @@ I'm interested in adding on a small supercomputer cluster with something like Ku
 
 ### SynCIPHER Web App
 
-![](../images/SynCIPHERimg.png)
+![](/images/SynCIPHERimg.png){: loading="lazy"}
 
 In the process of developing an `R Shiny` app to make analysis with `DECIPHER` and `SynExtend` simpler for end-users. Code is available at https://github.com/ahl27/SYNCIPHER-app, and the end results will be publicly released soon!
 

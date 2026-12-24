@@ -11,7 +11,7 @@ title                    : "Aidan Lakshman"
 title_separator          : "-"
 name                     : &name "Aidan Lakshman"
 description              : &description "Aidan Lakshman's personal webpage"
-url                      : https://www.ahl27.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://ahl27.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ahl27/ahl27.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               :  false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -81,7 +81,7 @@ analytics:
 # Site Author
 author:
   name             : "Aidan Lakshman"
-  avatar           : "TreePhotoCropped.png"
+  avatar           : "TreePhotoCropped.jpg"
   bio              : "Software Engineer at Google"
   location         : "New York, NY"
   employer         :

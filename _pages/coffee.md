@@ -36,11 +36,11 @@ I first really got into coffee while studying abroad in Japan! My host family fo
 
 #### Gallery
 
-![](../621C0496-AC7E-40C9-BCAF-84C61088FE2F.jpeg)
-![](../images/742AEA55-45C6-4C34-A6D2-326AA3AB77DB.jpeg)
+![](/images/621C0496-AC7E-40C9-BCAF-84C61088FE2F.jpeg){: loading="lazy"}
+![](/images/742AEA55-45C6-4C34-A6D2-326AA3AB77DB.jpeg){: loading="lazy"}
 
 #### Setup
 
-![](../2D143280-6471-4805-B6B5-E5E512565BDE.jpeg)
+![](/images/2D143280-6471-4805-B6B5-E5E512565BDE.jpeg){: loading="lazy"}
 I'm using a [Niche Zero](https://www.nichecoffee.co.uk/) grinder with a [Fellow Stagg EKG](https://fellowproducts.com/) for my coffee.
 For espresso drinks, I use a [Cafelat Robot](https://www.youtube.com/watch?v=11ZSXVZbQbA) with the [Subminimal Nanofoamer](https://subminimal.com/products/nanofoamer), though these days I mostly brew V60s.
