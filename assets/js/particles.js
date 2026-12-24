@@ -1,28 +1,45 @@
-var particles= document.getElementById("particles");
+(function () {
+    var particles = document.getElementById("particles");
+    if (!particles) return;
 
-function main(){
-    var np = document.documentElement.clientWidth / 29;
-    particles.innerHTML = "";
-    for (var i = 0; i < np; i++) {
+    function buildParticles() {
         var w = document.documentElement.clientWidth;
         var h = document.documentElement.clientHeight;
-        var rndw = Math.floor(Math.random() * w ) + 1;
-        var rndh = Math.floor(Math.random() * h ) + 1;
-        var widthpt = Math.floor(Math.random() * 8) + 3;
-        var opty = Math.floor(Math.random() * 4) + 2;
-        var anima = Math.floor(Math.random() * 12) + 8;
+        var np = Math.floor(w / 29);
+        var frag = document.createDocumentFragment();
 
-        var div = document.createElement("div");
-        div.classList.add("particle");
-        div.style.marginLeft = rndw+"px";
-        div.style.marginTop = rndh+"px";
-        div.style.width = widthpt+"px";
-        div.style.height = widthpt+"px";
-        div.style.background = "silver";
-        div.style.opacity = opty;
-        div.style.animation = "move "+anima+"s ease-in infinite ";
-        particles.appendChild(div);
+        for (var i = 0; i < np; i++) {
+            var rndw = Math.floor(Math.random() * w);
+            var rndh = Math.floor(Math.random() * h);
+            var size = Math.floor(Math.random() * 8) + 8;
+            var opacity = (Math.random() * 0.45 + 0.4).toFixed(2);
+            var duration = Math.floor(Math.random() * 12) + 8;
+            var delay = -(Math.random() * duration).toFixed(2);
+
+            var div = document.createElement("div");
+            div.className = "particle";
+            div.style.left = rndw + "px";
+            div.style.top = rndh + "px";
+            div.style.width = size + "px";
+            div.style.height = size + "px";
+            div.style.setProperty("--p-opacity", opacity);
+            div.style.animation = "move " + duration + "s ease-in " + delay + "s infinite";
+            frag.appendChild(div);
+        }
+
+        particles.textContent = "";
+        particles.appendChild(frag);
     }
-}
-window.addEventListener("resize", main);
-window.addEventListener("load", main);
+
+    var resizeTimer = null;
+    window.addEventListener("resize", function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(buildParticles, 150);
+    });
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", buildParticles);
+    } else {
+        buildParticles();
+    }
+})();
